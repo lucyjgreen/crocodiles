@@ -2,11 +2,11 @@
 body {
 background: #f7f7f7;
 color: #333333;
-font-family: "DM Sans", sans-serif;
+font-family: "merriweather", serif;
 }
 
 h1, h2 {
-font-family: "DM Serif Display", serif;
+font-family: "merriweather", serif;
 }
 
 section,header { 
@@ -14,29 +14,116 @@ section,header {
     max-width: 800px;
     margin: auto;
 }
+
 h1 {
     font-size: 7.594rem;
     margin-top: 2em;
 }
+
 h2 {
     font-size: 2.250rem;
     margin: 3em 0 1em 0;
 }
 
 header p { 
-  font-family: "DM Sans", sans-serif;
-  font-size: 1.500rem;
-  color:#286575;
-}
-
-blockquote{ 
-    font-family: "DM Sans";
-
-}
-
-p, blockquotes {
+  font-family: "merriweather", sans-serif;}
+ 
+  p, blockquotes {
     margin-bottom: 1.5rem;
     line-height: 1.5rem; 
+  }
+
+h1, h2 blockquote{
+    color:#333333;
 }
 
+.responsivenav{
+    background: #987654;
+    padding-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+#logo{
+    font-size: 2rem;
+    color: #987654;
+    font-family: "merriweather", serif;
+   font-weight: 600;
+   padding-left: 35px;
+}
+
+a {
+    color: #24a0bf;
+    text-decoration: none;
+    border-bottom: 2px dotted;
+    font-weight: 600;
+}
+
+a:hover {
+    color:aqua;
+    transition: all 0.8s;
+}
+
+nav{
+    display:flex;
+    padding: 1.5rem 0;
+    font-size: 0.8rem;
+}
+
+nav ul{
+    text-align: right;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    list-style-type: none;
+    padding-right: 70px;
+}
+
+nav ul li{
+    display: inline;
+    margin-top: 5px;
+}
+nav a{
+    border-bottom: none;
+    text-decoration: none;
+    color: #987654;
+    padding: 1px;
+}
+
+nav a:hover {
+    color:#333333;
+    transition: all 0.3s ease-in-out;
+}
+
+.light{
+    background: #345678;
+    padding: 3rem 0;
+}
+
+.books ul {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.books li {
+    padding-bottom: 1rem;
+}
+
+footer {
+    text-align: center;
+    
+}
+footer{
+    background: #286575;
+    color: #333333;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+footer a {
+    color: #e88f11
+}
+
+footer a:hover {
+    color: #e8c411
+}
